@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_bg">#F4F7FB</color>
+    <color name="navy">#183153</color>
+    <color name="teal">#168C8C</color>
+    <color name="delete_red">#C74747</color>
+    <color name="text_primary">#243247</color>
+    <color name="text_secondary">#64748B</color>
+</resources>
